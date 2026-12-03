@@ -7,7 +7,7 @@ import java.util.LinkedHashMap;
 /**
  * Hash table (voterId -> Voter) for quick voter registration checks and verification.
  *
- * @author Rudy Anonuevo
+ * @author Justin Marfil
  */
 public class VoterRegistry {
     private HashMap<Integer, Voter> table;
