@@ -4,9 +4,6 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import javax.swing.*;
 
-/**
- * @author Rudy Anonuevo
- */
 public class ElectionFrame extends JFrame implements ActionListener {
     private final VotingManager manager;
     private JTextField txtTitle;
