@@ -8,7 +8,7 @@ import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 
 /**
- * @author Rudy Anonuevo
+ * @author Justin Marfil
  */
 public class VoterFrame extends JFrame implements ActionListener {
     private final VotingManager manager;
