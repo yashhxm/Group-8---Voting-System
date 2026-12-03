@@ -4,9 +4,7 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import javax.swing.*;
 
-/**
- * @author Rudy Anonuevo
- */
+
 public class RegisterFrame extends JFrame implements ActionListener {
     private JTextField txtVoterId, txtName;
     private JPasswordField txtPassword, txtConfirm;
