@@ -5,9 +5,6 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.sql.Statement;
 
-/**
- * @author Zhea May Dagangon
- */
 public class DBConnection {
     private static final String SERVER_URL = "jdbc:mysql://localhost:3306/?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true";
     private static final String URL = "jdbc:mysql://localhost:3306/voting_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true";
