@@ -10,13 +10,6 @@ import java.util.Collection;
 import java.util.Map;
 import java.util.TreeMap;
 
-/**
- * Manages the election for ONE logged-in user (Admin or Voter).
- * Data structures: hash table (VoterRegistry), graph (VoteGraph), merge sort (candidate listings),
- * insertion sort (votes by party).
- *
- * @author Justin Marfil
- */
 public class VotingManager {
 
     public static final String STATUS_NOT_STARTED = "Not Started";
