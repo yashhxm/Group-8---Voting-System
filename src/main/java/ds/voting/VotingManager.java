@@ -15,7 +15,7 @@ import java.util.TreeMap;
  * Data structures: hash table (VoterRegistry), graph (VoteGraph), merge sort (candidate listings),
  * insertion sort (votes by party).
  *
- * @author Rudy Anonuevo
+ * @author Justin Marfil
  */
 public class VotingManager {
 
