@@ -3,13 +3,6 @@ package ds.voting;
 import java.util.ArrayList;
 import java.util.HashMap;
 
-/**
- * Graph (adjacency lists) with two kinds of nodes: voters and candidates.
- * An edge voter -> candidate means "this voter voted for this candidate".
- * The degree of a candidate node is that candidate's vote count.
- *
- * @author Rudy Anonuevo
- */
 public class VoteGraph {
     private HashMap<Integer, ArrayList<Integer>> voterEdges;      // voterId -> candidates voted for
     private HashMap<Integer, ArrayList<Integer>> candidateEdges;  // candidateId -> voters who voted for it
