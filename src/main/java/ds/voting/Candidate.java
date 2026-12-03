@@ -1,7 +1,7 @@
 package ds.voting;
 
 /**
- * @author Rudy Anonuevo
+ * @author Yash Ani
  */
 public class Candidate {
     private int candidateId;
