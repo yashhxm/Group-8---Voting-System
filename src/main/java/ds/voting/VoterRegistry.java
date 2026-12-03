@@ -5,7 +5,6 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 
 /**
- * Hash table (voterId -> Voter) for quick voter registration checks and verification.
  *
  * @author Justin Marfil
  */
