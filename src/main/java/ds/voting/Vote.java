@@ -1,8 +1,5 @@
 package ds.voting;
 
-/**
- * @author Rudy Anonuevo
- */
 public class Vote {
     private int voteId;
     private int voterId;
