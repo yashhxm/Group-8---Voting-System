@@ -6,9 +6,6 @@ import java.util.ArrayList;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 
-/**
- * @author Zhea May Dagangon
- */
 public class CandidateFrame extends JFrame implements ActionListener {
     private final VotingManager manager;
     private DefaultTableModel candidateModel;
