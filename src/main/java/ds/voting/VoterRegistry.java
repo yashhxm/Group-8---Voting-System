@@ -4,10 +4,6 @@ import java.util.Collection;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 
-/**
- *
- * @author Justin Marfil
- */
 public class VoterRegistry {
     private HashMap<Integer, Voter> table;
 
