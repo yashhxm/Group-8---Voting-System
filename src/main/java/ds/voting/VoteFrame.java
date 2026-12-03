@@ -5,9 +5,6 @@ import java.awt.event.ActionListener;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 
-/**
- * @author Rudy Anonuevo
- */
 public class VoteFrame extends JFrame implements ActionListener {
     private final VotingManager manager;
     private DefaultTableModel ballotModel;
