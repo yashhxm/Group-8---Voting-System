@@ -8,9 +8,7 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import javax.swing.*;
 
-/**
- * @author Rudy Anonuevo
- */
+
 public class LoginFrame extends JFrame implements ActionListener {
     private JTextField txtUser;
     private JPasswordField txtPassword;
